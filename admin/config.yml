@@ -1,10 +1,8 @@
 local_backend: true
 
 # Configuración de Decap CMS
-# Cambia `repo` por tu usuario/repositorio de GitHub (o GitLab).
-
 backend:
- name: git-gateway # Git Gateway (Netlify) o GitHub OAuth según hosting
+ name: github
  repo: julioavantt1/chesstempo
  branch: main
 
