@@ -1,0 +1,152 @@
+local_backend: true
+
+# Configuración de Decap CMS
+# Cambia `repo` por tu usuario/repositorio de GitHub (o GitLab).
+
+backend:
+ name: git-gateway # Git Gateway (Netlify) o GitHub OAuth según hosting
+ repo: julioavantt1/chesstempo
+ branch: main
+
+# Para GitHub directo sin Netlify puedes usar:
+# backend:
+#   name: github
+#   repo: TU_USUARIO/TU_REPO
+#   branch: main
+
+media_folder: "static/img"
+public_folder: "/static/img"
+
+collections:
+ - name: "posts"
+   label: "Posts"
+   folder: "posts"
+   create: true
+   slug: "{{slug}}"
+   fields:
+    - { label: "Repertorio", name: "repertorio", widget: "string" }
+    - { label: "Jugadas", name: "jugadas", widget: "string" }
+    - label: "Explicaciones"
+      name: "explicaciones"
+      widget: "object"
+      fields:
+       - {
+          label: "Explicación 1",
+          name: "explain1",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 2",
+          name: "explain2",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 3",
+          name: "explain3",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 4",
+          name: "explain4",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 5",
+          name: "explain5",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 6",
+          name: "explain6",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 7",
+          name: "explain7",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 8",
+          name: "explain8",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 9",
+          name: "explain9",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 10",
+          name: "explain10",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 11",
+          name: "explain11",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 12",
+          name: "explain12",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 13",
+          name: "explain13",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 14",
+          name: "explain14",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 15",
+          name: "explain15",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 16",
+          name: "explain16",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 17",
+          name: "explain17",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 18",
+          name: "explain18",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 19",
+          name: "explain19",
+          widget: "string",
+          required: false,
+         }
+       - {
+          label: "Explicación 20",
+          name: "explain20",
+          widget: "string",
+          required: false,
+         }
